@@ -1,0 +1,1 @@
+# gomami-japan-vps-benchmark
